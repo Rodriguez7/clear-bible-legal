@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Free Bible Reading Plan Generator (2027) | Clear Bible</title>
+  <meta name="description" content="Create a free, printable Bible reading plan for 2027 or any start date. Read the whole Bible in a year, the New Testament in 90 days, or the Gospels in 30 days.">
+  <link rel="canonical" href="https://rodriguez7.github.io/clear-bible-legal/bible-reading-plan.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Your free Bible reading plan | Clear Bible">
+  <meta property="og:description" content="Choose a pace, pick a date, and print a day-by-day Scripture reading schedule.">
+  <meta property="og:image" content="https://rodriguez7.github.io/clear-bible-legal/app-icon.png">
+  <meta name="apple-itunes-app" content="app-id=6818868594">
+  <link rel="icon" href="app-icon.png">
+  <link rel="stylesheet" href="marketing.css">
+  <link rel="stylesheet" href="reading-plan.css">
+  <script defer src="reading-plan-data.js"></script>
+  <script defer src="reading-plan.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="./"><img src="app-icon.png" alt="" width="34" height="34"> Clear Bible</a>
+    <nav aria-label="Site"><a href="./">Home</a><a href="study-guide.html">Study guide</a><a href="support.html">Support</a></nav>
+  </header>
+  <main class="planner-page">
+    <section class="plan-intro">
+      <p class="eyebrow">FREE READING TOOL · 2027</p>
+      <h1>Your Bible reading<br>plan for 2027.</h1>
+      <p class="intro">Create your own Bible reading plan. Choose what to read, set a pace you can keep, and take your daily schedule with you.</p>
+      <p class="small muted">No sign-up. No payment. Print or save as PDF.</p>
+    </section>
+    <section class="planner" aria-label="Bible reading plan generator">
+      <form id="plan-form" class="plan-controls">
+        <p class="eyebrow">MAKE IT YOURS</p>
+        <h2>Bible reading plan generator</h2>
+        <label for="scope">What would you like to read?</label>
+        <select id="scope" name="scope">
+          <option value="all">Whole Bible (66 books)</option>
+          <option value="new">New Testament</option>
+          <option value="gospels">The four Gospels</option>
+          <option value="psalms">Psalms</option>
+          <option value="john">Gospel of John</option>
+        </select>
+        <label for="duration">How many days?</label>
+        <select id="duration" name="duration">
+          <option value="365">365 days (one year)</option>
+          <option value="180">180 days</option>
+          <option value="90">90 days</option>
+          <option value="60">60 days</option>
+          <option value="30">30 days</option>
+          <option value="21">21 days</option>
+          <option value="custom">Choose your own</option>
+        </select>
+        <div id="custom-wrap" hidden><label for="custom-days">Number of days</label><input id="custom-days" type="number" min="1" max="1189" step="1" value="365"></div>
+        <label for="start">Start date</label>
+        <input id="start" type="date" min="1900-01-01" max="2099-12-31" required value="2027-01-01">
+        <button class="store primary generate" type="submit">Generate my plan</button>
+        <p id="form-error" class="error" role="alert"></p>
+        <p class="small muted">Plans use the standard 66-book Protestant Bible and follow book order, not historical chronology. Chapters vary in length.</p>
+      </form>
+      <div class="plan-preview" id="plan">
+        <div class="preview-head">
+          <div><p class="eyebrow">YOUR PLAN</p><h2 id="plan-title">Whole Bible in one year</h2><p id="plan-dates" class="muted small">January 1 – December 31, 2027</p></div>
+          <div class="plan-actions"><button type="button" class="store secondary" id="print-plan">Print / PDF</button><button type="button" class="store secondary" id="download-plan">CSV</button></div>
+        </div>
+        <div class="plan-stats"><div><strong id="plan-days">365</strong><span>Days</span></div><div><strong id="plan-count">1,189</strong><span>Chapters</span></div><div><strong id="plan-pace">3–4</strong><span>Chapters / day</span></div></div>
+        <p id="plan-status" class="sr-only" role="status" aria-live="polite"></p>
+        <div class="schedule-wrap" tabindex="0" role="region" aria-label="Daily reading schedule">
+          <table><thead><tr><th scope="col">Done</th><th scope="col">Date</th><th scope="col">Reading</th></tr></thead>
+          <tbody id="schedule"><tr><td>□</td><td>Jan 1</td><td>Genesis 1–3</td></tr><tr><td>□</td><td>Jan 2</td><td>Genesis 4–6</td></tr><tr><td>□</td><td>Jan 3</td><td>Genesis 7–9</td></tr></tbody></table>
+        </div>
+        <noscript><p>Enable JavaScript to generate the full schedule and export your plan.</p></noscript>
+        <p class="small muted preview-note">Scroll for every reading. Print includes the full schedule. Checkmarks reset if you reload or create a new plan; your CSV includes them.</p>
+        <a class="print-site" href="https://rodriguez7.github.io/clear-bible-legal/">Clear Bible · Free reading plan generator</a>
+      </div>
+    </section>
+    <section class="guide app-promo">
+      <div><p class="eyebrow">KEEP READING WITH CLEAR BIBLE</p><h2>A Bible for the questions that come up along the way.</h2><p>Read Scripture without an account. When you need more context, Clear Bible Plus offers verse explanations, related passages and guided lessons. AI explanations can be wrong; always return to the text.</p>
+      <div class="downloads"><a class="store primary" href="https://apps.apple.com/us/app/id6818868594" data-store="ios">App Store ↗</a><a class="store secondary" href="https://play.google.com/store/apps/details?id=app.clarus.android&amp;referrer=utm_source%3Dclear_bible_web%26utm_medium%3Dorganic%26utm_campaign%3Dbible_reading_plan" data-store="android">Google Play ↗</a></div>
+      <p class="small muted">Free Bible reading. Optional Plus subscription. Open the app and look up the chapters from your plan.</p></div>
+      <img src="reader.png" alt="Clear Bible reading app" width="207" height="450" loading="lazy">
+    </section>
+    <section class="plan-guide">
+      <p class="eyebrow">FIND A PACE THAT LASTS</p>
+      <h2>How to choose a Bible reading plan</h2>
+      <div class="plan-tips">
+        <article><h3>Read the Bible in a year</h3><p>Start January 1, 2027, select the whole Bible and 365 days. You will cover all 1,189 chapters by December 31 with three or four chapters each day. You can also begin on any date.</p></article>
+        <article><h3>Start with the Gospels</h3><p>If you're new to the Bible, try the four Gospels in 30 days, or John in 21 days. Follow the story of Jesus one passage at a time rather than rushing through a large schedule.</p></article>
+        <article><h3>Read the New Testament in 90 days</h3><p>A shorter plan of two or three chapters most days makes it possible to explore the Gospels, Acts, the letters and Revelation over three months.</p></article>
+      </div>
+      <h2>Questions about reading plans</h2>
+      <div class="questions">
+        <details><summary>Can I download a Bible reading plan PDF?</summary><p>Yes. Generate a schedule, select Print / PDF and choose Save as PDF in your browser's print dialogue. You can also print the full plan or download it as a CSV for a spreadsheet.</p></details>
+        <details><summary>Do I have to begin on January 1?</summary><p>No. Choose any start date. The dates and estimated daily chapter counts are calculated automatically.</p></details>
+        <details><summary>Is this a chronological Bible reading plan?</summary><p>No. This generator follows the order of the books in the standard 66-book Protestant Bible, from Genesis to Revelation for the whole Bible. A historical chronological plan would order passages by their approximate time period instead.</p></details>
+        <details><summary>What if I miss a day?</summary><p>Resume with the next unread passage rather than abandoning your plan. You can shift your start date or choose a more manageable schedule. Reading a passage attentively matters more than finishing a checklist.</p></details>
+      </div>
+      <p>Need help understanding what you read? <a href="study-guide.html">Read our practical Bible study guide.</a></p>
+    </section>
+  </main>
+  <footer><span>Clear Bible · Rise</span><nav aria-label="Legal and help"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="imprint.html">Imprint</a></nav></footer>
+</body>
+</html>
