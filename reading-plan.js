@@ -107,5 +107,16 @@
     a.href=url; a.download='clear-bible-reading-plan-'+activePlan.rows[0].date.toISOString().slice(0,10)+'.csv';
     a.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
   });
+  const query = new URLSearchParams(location.search);
+  const presetScope = query.get('scope');
+  const presetDays = Number(query.get('days'));
+  if (presetScope && Object.hasOwn(scopes,presetScope)) {
+    scope.value = presetScope;
+    const validDays = Number.isInteger(presetDays) && presetDays >= 1 && presetDays <= chapters(presetScope).length;
+    if (validDays) {
+      if ([...duration.options].some(o => Number(o.value) === presetDays)) duration.value=String(presetDays);
+      else {duration.value='custom';custom.value=String(presetDays);}
+    } else duration.value = {all:'365',new:'90',gospels:'30',psalms:'30',john:'21'}[presetScope];
+  }
   setDurationOptions();render();
 })();
